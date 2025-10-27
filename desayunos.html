@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ViveSano - menu</menu></title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Fondo y tipografía general */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #FFF7F0;
+      color: #333;
+      margin: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 1rem 0;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.8rem;
+      color: #2E8B57 !important;
+    }
+
+    .nav-link {
+      color: #2E8B57 !important;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: #FF6347 !important;
+    }
+
+    /* Título del menú */
+    .menu-header {
+      text-align: center;
+      padding: 50px 15px 20px 15px;
+    }
+
+    .menu-header h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #2E8B57;
+    }
+
+    .menu-header p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* Contenedor de menú */
+    .container-menu {
+      padding: 20px 15px 50px 15px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Tarjetas de menú */
+    .menu-card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+
+    /* Imágenes del menú */
+    .menu-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+
+    .menu-card img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Cuerpo de la tarjeta */
+    .menu-card .card-body {
+      padding: 15px;
+    }
+
+    .menu-card .card-title {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #2E8B57;
+    }
+
+    .menu-card .card-text {
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    /* Precio */
+    .menu-card .price {
+      font-weight: bold;
+      font-size: 1.1rem;
+      color: #FF6347;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container-menu {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container-menu {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+  
+
+  <!-- Título de la sección -->
+  <section class="menu-header">
+    <h1>Menú Saludable</h1>
+    <p>Comida deliciosa y nutritiva para tu día a día</p>
+  </section>
+
+  <!-- Contenedor de menú -->
+  <div class="container-menu">
+
+<!-- Tarjeta 1 -->
+<div class="menu-card card">
+  <img src="https://www.shutterstock.com/image-photo/bolivian-baked-filled-potatoes-chicken-260nw-1886205514.jpg" alt="Salteñas">
+  <div class="card-body">
+    <h5 class="card-title">Salteñas</h5>
+    <p class="card-text">Empanadas jugosas de carne, pollo o queso.</p>
+    <p class="price">Bs 15</p>
+  </div>
+</div>
+
+<!-- Tarjeta 2 -->
+<div class="menu-card card">
+  <img src="https://www.boliviaentusmanos.com/amarillas1/businesscard/imagenes/spih3.jpg" alt="Api con Pastel">
+  <div class="card-body">
+    <h5 class="card-title">Api con Pastel</h5>
+    <p class="card-text">Bebida caliente de maíz morado acompañada de pastel frito.</p>
+    <p class="price">Bs 12</p>
+  </div>
+</div>
+
+<!-- Tarjeta 3 -->
+<div class="menu-card card">
+  <img src="https://www.gourmet.cl/wp-content/uploads/2012/01/Humitas-e1325692985982.jpg" alt="Humintas">
+  <div class="card-body">
+    <h5 class="card-title">Humintas</h5>
+    <p class="card-text">Pastel de maíz tierno cocido envuelto en hoja de maíz.</p>
+    <p class="price">Bs 12</p>
+  </div>
+</div>
+
+<!-- Tarjeta 4 -->
+<div class="menu-card card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKSyJAjPFiQjSCM3t17t8DWojYs2FfTmi3TA&s" alt="Pan de Arroz">
+  <div class="card-body">
+    <h5 class="card-title">Pan de Arroz</h5>
+    <p class="card-text">Pan suave hecho con harina de arroz, ideal para desayunos.</p>
+    <p class="price">Bs 10</p>
+  </div>
+</div>
+
+<!-- Tarjeta 5 -->
+<div class="menu-card card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTakSOGDKTCmFwFsm7uAEMGdSXRWzbUsSsCXg&s" alt="Yogur con Frutas">
+  <div class="card-body">
+    <h5 class="card-title">Yogur con Frutas</h5>
+    <p class="card-text">Yogur natural acompañado de frutas frescas de temporada.</p>
+    <p class="price">Bs 15</p>
+  </div>
+</div>
+
+<!-- Tarjeta 6 -->
+<div class="menu-card card">
+  <img src="https://thumbs.dreamstime.com/b/colecci%C3%B3n-de-tostadas-miel-png-con-llovizna-dorada-sobre-fondo-transparente-381746361.jpg" alt="Trigo Tostado">
+  <div class="card-body">
+    <h5 class="card-title">Trigo Tostado</h5>
+    <p class="card-text">Cereal de trigo tostado servido con leche o miel.</p>
+    <p class="price">Bs 12</p>
+  </div>
+</div>
+
+<!-- Tarjeta 7 -->
+<div class="menu-card card">
+  <img src="https://www.buenvivirdigital.com/user-files/blog/1681825138quesillo.jpg" alt="Quesillo">
+  <div class="card-body">
+    <h5 class="card-title">Quesillo</h5>
+    <p class="card-text">Queso fresco boliviano con un toque de miel o panela.</p>
+    <p class="price">Bs 10</p>
+  </div>
+</div>
+
+<!-- Tarjeta 8 -->
+<div class="menu-card card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA6evjl3OP1CtqAXtIN_l78NWgbwBVLNtf5Q&s" alt="Mote con Quesillo">
+  <div class="card-body">
+    <h5 class="card-title">Mote con Quesillo</h5>
+    <p class="card-text">Granos de maíz cocidos acompañados de queso fresco.</p>
+    <p class="price">Bs 15</p>
+  </div>
+</div>
+
+<!-- Tarjeta 9 -->
+<div class="menu-card card">
+  <img src="https://e7.pngegg.com/pngimages/710/955/png-clipart-porridge-breakfast-cereal-oatmeal-breakfast-food-dried-fruit.png" alt="Avena con Frutas">
+  <div class="card-body">
+    <h5 class="card-title">Avena con Frutas</h5>
+    <p class="card-text">Avena integral con leche y frutas frescas de temporada.</p>
+    <p class="price">Bs 12</p>
+  </div>
+</div>
+
+
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
